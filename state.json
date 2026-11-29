@@ -118,6 +118,15 @@
           "out": "2026-10-29T05:30:18.430Z"
         }
       }
+    },
+    {
+      "store": "Tacoma Mall",
+      "parts": {
+        "MK1F4LL/A": {
+          "in": "2026-11-29T02:45:30.327Z",
+          "out": null
+        }
+      }
     }
   ],
   "pending": {
@@ -125,8 +134,8 @@
       "store": "Tacoma Mall",
       "part": "MK1F4LL/A",
       "prevOut": null,
-      "token": "",
-      "leaseUntil": 0
+      "token": "83815cf2-be56-43e6-a460-ec8aba7e6f0e",
+      "leaseUntil": 1795920510327
     }
   }
 }
