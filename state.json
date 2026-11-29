@@ -129,13 +129,5 @@
       }
     }
   ],
-  "pending": {
-    "Tacoma Mall|MK1F4LL/A": {
-      "store": "Tacoma Mall",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "83815cf2-be56-43e6-a460-ec8aba7e6f0e",
-      "leaseUntil": 1795920510327
-    }
-  }
+  "pending": {}
 }
