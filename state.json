@@ -187,10 +187,43 @@
       "parts": {
         "MK1F4LL/A": {
           "in": "2026-12-04T08:56:23.303Z",
+          "out": "2026-12-05T22:45:35.680Z"
+        }
+      }
+    },
+    {
+      "store": "Alderwood",
+      "parts": {
+        "MK1F4LL/A": {
+          "in": "2026-12-05T22:45:35.680Z",
+          "out": null
+        }
+      }
+    },
+    {
+      "store": "University Village",
+      "parts": {
+        "MK1F4LL/A": {
+          "in": "2026-12-05T22:45:35.680Z",
           "out": null
         }
       }
     }
   ],
-  "pending": {}
+  "pending": {
+    "Alderwood|MK1F4LL/A": {
+      "store": "Alderwood",
+      "part": "MK1F4LL/A",
+      "prevOut": null,
+      "token": "41f5d569-28db-4a9f-8021-26bc6df8448b",
+      "leaseUntil": 1796510915680
+    },
+    "University Village|MK1F4LL/A": {
+      "store": "University Village",
+      "part": "MK1F4LL/A",
+      "prevOut": null,
+      "token": "4a054112-4439-4525-94b4-00db82c5d651",
+      "leaseUntil": 1796510915680
+    }
+  }
 }
