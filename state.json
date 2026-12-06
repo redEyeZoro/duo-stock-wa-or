@@ -228,20 +228,5 @@
       }
     }
   ],
-  "pending": {
-    "Bellevue Square|MK1F4LL/A": {
-      "store": "Bellevue Square",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "ff3097f8-ba5d-4381-a8d4-db3de284ec92",
-      "leaseUntil": 1796527999857
-    },
-    "Pioneer Place|MK1F4LL/A": {
-      "store": "Pioneer Place",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "d4f7b363-9848-4f88-afbf-ba1f33063c95",
-      "leaseUntil": 1796527999857
-    }
-  }
+  "pending": {}
 }
