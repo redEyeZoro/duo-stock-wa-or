@@ -226,7 +226,24 @@
           "out": null
         }
       }
+    },
+    {
+      "store": "Alderwood",
+      "parts": {
+        "MK1F4LL/A": {
+          "in": "2026-12-08T00:36:46.177Z",
+          "out": null
+        }
+      }
     }
   ],
-  "pending": {}
+  "pending": {
+    "Alderwood|MK1F4LL/A": {
+      "store": "Alderwood",
+      "part": "MK1F4LL/A",
+      "prevOut": null,
+      "token": "fdb63d43-e741-4041-89b1-4180aa24f9d1",
+      "leaseUntil": 1796690386177
+    }
+  }
 }
