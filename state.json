@@ -255,20 +255,5 @@
       }
     }
   ],
-  "pending": {
-    "Bellevue Square|MK1F4LL/A": {
-      "store": "Bellevue Square",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "42bf9b56-8a27-4d50-a4d6-4819048739bc",
-      "leaseUntil": 1797407670944
-    },
-    "Tacoma Mall|MK1F4LL/A": {
-      "store": "Tacoma Mall",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "28f4abb0-e55c-4f0c-ba8f-f0903bcdd671",
-      "leaseUntil": 1797407670944
-    }
-  }
+  "pending": {}
 }
