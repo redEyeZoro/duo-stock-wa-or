@@ -253,7 +253,24 @@
           "out": null
         }
       }
+    },
+    {
+      "store": "Pioneer Place",
+      "parts": {
+        "MK1F4LL/A": {
+          "in": "2026-12-17T00:27:10.564Z",
+          "out": null
+        }
+      }
     }
   ],
-  "pending": {}
+  "pending": {
+    "Pioneer Place|MK1F4LL/A": {
+      "store": "Pioneer Place",
+      "part": "MK1F4LL/A",
+      "prevOut": null,
+      "token": "a74a2b2e-c8af-411f-9f03-016b1d653cb3",
+      "leaseUntil": 1797467410564
+    }
+  }
 }
