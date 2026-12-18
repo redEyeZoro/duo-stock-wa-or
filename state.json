@@ -300,34 +300,5 @@
       }
     }
   ],
-  "pending": {
-    "Bellevue Square|MK1F4LL/A": {
-      "store": "Bellevue Square",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "4ec26822-c4a7-4980-8e86-97eb5730b8ff",
-      "leaseUntil": 1797632232971
-    },
-    "Alderwood|MK1F4LL/A": {
-      "store": "Alderwood",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "fc58e648-b6d8-4fb1-819c-9605ba6d66e9",
-      "leaseUntil": 1797632232971
-    },
-    "University Village|MK1F4LL/A": {
-      "store": "University Village",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "8cad53c7-dd08-4c55-92c0-038187ee6530",
-      "leaseUntil": 1797632232971
-    },
-    "Southcenter|MK1F4LL/A": {
-      "store": "Southcenter",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "f0f5d102-6e22-4958-8dd3-d3ea32f35606",
-      "leaseUntil": 1797632232971
-    }
-  }
+  "pending": {}
 }
