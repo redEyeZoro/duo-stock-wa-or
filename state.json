@@ -309,13 +309,5 @@
       }
     }
   ],
-  "pending": {
-    "River Park Square|MK1F4LL/A": {
-      "store": "River Park Square",
-      "part": "MK1F4LL/A",
-      "prevOut": null,
-      "token": "a121454d-da88-4f85-a2f8-37f10e7c55ac",
-      "leaseUntil": 1797643198820
-    }
-  }
+  "pending": {}
 }
